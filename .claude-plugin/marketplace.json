@@ -1,0 +1,35 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "balakumar",
+  "owner": {
+    "name": "Bala Kumar",
+    "email": "mail@balakumar.dev",
+    "url": "https://balakumar.dev"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugins by Bala Kumar",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-goal",
+      "description": "Persistent /goal command for Claude Code. Holds a long-running objective across turns, auto-continues via a Stop hook, and gates completion behind a configurable audit (default: an adversarial second Claude session that proves the objective was met).",
+      "author": {
+        "name": "Bala Kumar",
+        "email": "mail@balakumar.dev",
+        "url": "https://balakumar.dev"
+      },
+      "category": "productivity",
+      "version": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/balakumardev/claude-code-goal",
+      "repository": "https://github.com/balakumardev/claude-code-goal",
+      "keywords": ["goal", "objective", "audit", "long-running", "codex"],
+      "source": {
+        "source": "github",
+        "repo": "balakumardev/claude-code-goal",
+        "ref": "main"
+      }
+    }
+  ]
+}
