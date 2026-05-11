@@ -20,11 +20,17 @@
         "url": "https://balakumar.dev"
       },
       "category": "productivity",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "MIT",
       "homepage": "https://github.com/balakumardev/claude-code-goal",
       "repository": "https://github.com/balakumardev/claude-code-goal",
-      "keywords": ["goal", "objective", "audit", "long-running", "codex"],
+      "keywords": [
+        "goal",
+        "objective",
+        "audit",
+        "long-running",
+        "codex"
+      ],
       "source": {
         "source": "url",
         "url": "https://github.com/balakumardev/claude-code-goal.git",
